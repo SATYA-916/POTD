@@ -37,6 +37,7 @@ Each file is named `YYYY-MM-DD_<problem-slug>.py` and contains the problem state
 | 2026-11-23 | Product of the Last K Numbers | Medium | https://leetcode.com/problems/product-of-the-last-k-numbers/ |
 | 2026-11-25 | Smallest Unique Subarray | Hard | https://leetcode.com/problems/smallest-unique-subarray/ |
 | 2026-11-27 | Maximum Number of Items From Sale I | Medium | https://leetcode.com/problems/maximum-number-of-items-from-sale-i/ |
+| 2026-11-29 | Process Restricted Friend Requests | Hard | https://leetcode.com/problems/process-restricted-friend-requests/ |
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
