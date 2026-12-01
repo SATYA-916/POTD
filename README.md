@@ -65,6 +65,7 @@ Each file is named `YYYY-MM-DD_<problem-slug>.py` and contains the problem state
 ## Hash Table
 |  |
 | ------- |
+| [0264-ugly-number-ii](https://github.com/SATYA-916/POTD/tree/master/0264-ugly-number-ii) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/SATYA-916/POTD/tree/master/0350-intersection-of-two-arrays-ii) |
 | [1357-apply-discount-every-n-orders](https://github.com/SATYA-916/POTD/tree/master/1357-apply-discount-every-n-orders) |
 ## Two Pointers
@@ -78,10 +79,12 @@ Each file is named `YYYY-MM-DD_<problem-slug>.py` and contains the problem state
 ## Dynamic Programming
 |  |
 | ------- |
+| [0264-ugly-number-ii](https://github.com/SATYA-916/POTD/tree/master/0264-ugly-number-ii) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/SATYA-916/POTD/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 ## Math
 |  |
 | ------- |
+| [0264-ugly-number-ii](https://github.com/SATYA-916/POTD/tree/master/0264-ugly-number-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/SATYA-916/POTD/tree/master/1352-product-of-the-last-k-numbers) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/SATYA-916/POTD/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Design
@@ -109,6 +112,10 @@ Each file is named `YYYY-MM-DD_<problem-slug>.py` and contains the problem state
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/SATYA-916/POTD/tree/master/3411-maximum-subarray-with-equal-products) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0264-ugly-number-ii](https://github.com/SATYA-916/POTD/tree/master/0264-ugly-number-ii) |
 <!---LeetCode Topics End-->lutions
 
 One tested Python solution per day for the [LeetCode Daily Coding Challenge](https://leetcode.com/problemset/), committed automatically every morning (IST).
