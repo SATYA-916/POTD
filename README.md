@@ -177,6 +177,7 @@ Each file is named `YYYY-MM-DD_<problem-slug>.py` and contains the problem state
 | 2026-11-27 | Maximum Number of Items From Sale I | Medium | https://leetcode.com/problems/maximum-number-of-items-from-sale-i/ |
 | 2026-11-29 | Process Restricted Friend Requests | Hard | https://leetcode.com/problems/process-restricted-friend-requests/ |
 | 2026-11-30 | Apply Discount Every n Orders | Medium | https://leetcode.com/problems/apply-discount-every-n-orders/ |
+| 2026-12-04 | First Matching Character From Both Ends | Easy | https://leetcode.com/problems/first-matching-character-from-both-ends/ |
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
