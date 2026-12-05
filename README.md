@@ -124,6 +124,7 @@ Each file is named `YYYY-MM-DD_<problem-slug>.py` and contains the problem state
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/SATYA-916/POTD/tree/master/1202-smallest-string-with-swaps) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/SATYA-916/POTD/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -136,6 +137,14 @@ Each file is named `YYYY-MM-DD_<problem-slug>.py` and contains the problem state
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/SATYA-916/POTD/tree/master/1202-smallest-string-with-swaps) |
+## Stack
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/SATYA-916/POTD/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Simulation
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/SATYA-916/POTD/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->lutions
 
 One tested Python solution per day for the [LeetCode Daily Coding Challenge](https://leetcode.com/problemset/), committed automatically every morning (IST).
