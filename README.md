@@ -52,6 +52,7 @@ Each file is named `YYYY-MM-DD_<problem-slug>.py` and contains the problem state
 | [1352-product-of-the-last-k-numbers](https://github.com/SATYA-916/POTD/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/SATYA-916/POTD/tree/master/1357-apply-discount-every-n-orders) |
 | [2256-minimum-average-difference](https://github.com/SATYA-916/POTD/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/SATYA-916/POTD/tree/master/2301-match-substring-after-replacement) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/SATYA-916/POTD/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/SATYA-916/POTD/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/SATYA-916/POTD/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -73,6 +74,7 @@ Each file is named `YYYY-MM-DD_<problem-slug>.py` and contains the problem state
 | [0350-intersection-of-two-arrays-ii](https://github.com/SATYA-916/POTD/tree/master/0350-intersection-of-two-arrays-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/SATYA-916/POTD/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/SATYA-916/POTD/tree/master/1357-apply-discount-every-n-orders) |
+| [2301-match-substring-after-replacement](https://github.com/SATYA-916/POTD/tree/master/2301-match-substring-after-replacement) |
 ## Two Pointers
 |  |
 | ------- |
@@ -126,6 +128,7 @@ Each file is named `YYYY-MM-DD_<problem-slug>.py` and contains the problem state
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/SATYA-916/POTD/tree/master/1202-smallest-string-with-swaps) |
+| [2301-match-substring-after-replacement](https://github.com/SATYA-916/POTD/tree/master/2301-match-substring-after-replacement) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/SATYA-916/POTD/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Depth-First Search
 |  |
@@ -147,6 +150,10 @@ Each file is named `YYYY-MM-DD_<problem-slug>.py` and contains the problem state
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/SATYA-916/POTD/tree/master/3561-resulting-string-after-adjacent-removals) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/SATYA-916/POTD/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->lutions
 
 One tested Python solution per day for the [LeetCode Daily Coding Challenge](https://leetcode.com/problemset/), committed automatically every morning (IST).
