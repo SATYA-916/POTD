@@ -198,6 +198,7 @@ Each file is named `YYYY-MM-DD_<problem-slug>.py` and contains the problem state
 | 2026-12-04 | First Matching Character From Both Ends | Easy | https://leetcode.com/problems/first-matching-character-from-both-ends/ |
 | 2026-12-07 | Minimum Number of Food Buckets to Feed the Hamsters | Medium | https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/ |
 | 2026-12-09 | Match Substring After Replacement | Hard | https://leetcode.com/problems/match-substring-after-replacement/ |
+| 2026-12-10 | Replace Elements in an Array | Medium | https://leetcode.com/problems/replace-elements-in-an-array/ |
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
