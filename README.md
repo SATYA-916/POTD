@@ -41,6 +41,7 @@ Each file is named `YYYY-MM-DD_<problem-slug>.py` and contains the problem state
 | 2026-11-30 | Apply Discount Every n Orders | Medium | https://leetcode.com/problems/apply-discount-every-n-orders/ |
 | 2026-12-01 | Ugly Number III | Medium | https://leetcode.com/problems/ugly-number-iii/ |
 | 2026-12-02 | Smallest String With Swaps | Medium | https://leetcode.com/problems/smallest-string-with-swaps/ |
+| 2026-12-11 | Subsequence After One Replacement | Medium | https://leetcode.com/problems/subsequence-after-one-replacement/ |
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
