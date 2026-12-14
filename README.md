@@ -42,6 +42,7 @@ Each file is named `YYYY-MM-DD_<problem-slug>.py` and contains the problem state
 | 2026-12-01 | Ugly Number III | Medium | https://leetcode.com/problems/ugly-number-iii/ |
 | 2026-12-02 | Smallest String With Swaps | Medium | https://leetcode.com/problems/smallest-string-with-swaps/ |
 | 2026-12-11 | Subsequence After One Replacement | Medium | https://leetcode.com/problems/subsequence-after-one-replacement/ |
+| 2026-12-14 | Count Fertile Pyramids in a Land | Hard | https://leetcode.com/problems/count-fertile-pyramids-in-a-land/ |
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
