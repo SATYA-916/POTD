@@ -45,6 +45,7 @@ Each file is named `YYYY-MM-DD_<problem-slug>.py` and contains the problem state
 | 2026-12-14 | Count Fertile Pyramids in a Land | Hard | https://leetcode.com/problems/count-fertile-pyramids-in-a-land/ |
 | 2026-12-17 | Longest Arithmetic Sequence After Changing At Most One Element | Medium | https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/ |
 | 2026-12-18 | Minimum Cost to Divide Array Into Subarrays | Hard | https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/ |
+| 2026-12-21 | Check if an Original String Exists Given Two Encoded Strings | Hard | https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/ |
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
