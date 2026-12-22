@@ -216,6 +216,7 @@ Each file is named `YYYY-MM-DD_<problem-slug>.py` and contains the problem state
 | 2026-12-07 | Minimum Number of Food Buckets to Feed the Hamsters | Medium | https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/ |
 | 2026-12-09 | Match Substring After Replacement | Hard | https://leetcode.com/problems/match-substring-after-replacement/ |
 | 2026-12-10 | Replace Elements in an Array | Medium | https://leetcode.com/problems/replace-elements-in-an-array/ |
+| 2026-12-22 | Minimum Deletions for At Most K Distinct Characters | Easy | https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/ |
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
