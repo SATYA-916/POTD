@@ -104,6 +104,7 @@ Each file is named `YYYY-MM-DD_<problem-slug>.py` and contains the problem state
 |  |
 | ------- |
 | [0264-ugly-number-ii](https://github.com/SATYA-916/POTD/tree/master/0264-ugly-number-ii) |
+| [0319-bulb-switcher](https://github.com/SATYA-916/POTD/tree/master/0319-bulb-switcher) |
 | [1352-product-of-the-last-k-numbers](https://github.com/SATYA-916/POTD/tree/master/1352-product-of-the-last-k-numbers) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/SATYA-916/POTD/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Design
@@ -179,6 +180,10 @@ Each file is named `YYYY-MM-DD_<problem-slug>.py` and contains the problem state
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SATYA-916/POTD/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/SATYA-916/POTD/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->lutions
 
 One tested Python solution per day for the [LeetCode Daily Coding Challenge](https://leetcode.com/problemset/), committed automatically every morning (IST).
