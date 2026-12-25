@@ -53,6 +53,7 @@ Each file is named `YYYY-MM-DD_<problem-slug>.py` and contains the problem state
 |  |
 | ------- |
 | [0350-intersection-of-two-arrays-ii](https://github.com/SATYA-916/POTD/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0498-diagonal-traverse](https://github.com/SATYA-916/POTD/tree/master/0498-diagonal-traverse) |
 | [1202-smallest-string-with-swaps](https://github.com/SATYA-916/POTD/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/SATYA-916/POTD/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/SATYA-916/POTD/tree/master/1357-apply-discount-every-n-orders) |
@@ -169,6 +170,7 @@ Each file is named `YYYY-MM-DD_<problem-slug>.py` and contains the problem state
 ## Simulation
 |  |
 | ------- |
+| [0498-diagonal-traverse](https://github.com/SATYA-916/POTD/tree/master/0498-diagonal-traverse) |
 | [2295-replace-elements-in-an-array](https://github.com/SATYA-916/POTD/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/SATYA-916/POTD/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## String Matching
@@ -187,6 +189,10 @@ Each file is named `YYYY-MM-DD_<problem-slug>.py` and contains the problem state
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/SATYA-916/POTD/tree/master/0319-bulb-switcher) |
+## Matrix
+|  |
+| ------- |
+| [0498-diagonal-traverse](https://github.com/SATYA-916/POTD/tree/master/0498-diagonal-traverse) |
 <!---LeetCode Topics End-->lutions
 
 One tested Python solution per day for the [LeetCode Daily Coding Challenge](https://leetcode.com/problemset/), committed automatically every morning (IST).
