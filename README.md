@@ -160,6 +160,7 @@ Each file is named `YYYY-MM-DD_<problem-slug>.py` and contains the problem state
 ## Breadth-First Search
 |  |
 | ------- |
+| [0967-numbers-with-same-consecutive-differences](https://github.com/SATYA-916/POTD/tree/master/0967-numbers-with-same-consecutive-differences) |
 | [1202-smallest-string-with-swaps](https://github.com/SATYA-916/POTD/tree/master/1202-smallest-string-with-swaps) |
 ## Union-Find
 |  |
@@ -201,6 +202,10 @@ Each file is named `YYYY-MM-DD_<problem-slug>.py` and contains the problem state
 |  |
 | ------- |
 | [2351-first-letter-to-appear-twice](https://github.com/SATYA-916/POTD/tree/master/2351-first-letter-to-appear-twice) |
+## Backtracking
+|  |
+| ------- |
+| [0967-numbers-with-same-consecutive-differences](https://github.com/SATYA-916/POTD/tree/master/0967-numbers-with-same-consecutive-differences) |
 <!---LeetCode Topics End-->lutions
 
 One tested Python solution per day for the [LeetCode Daily Coding Challenge](https://leetcode.com/problemset/), committed automatically every morning (IST).
