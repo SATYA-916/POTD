@@ -231,6 +231,7 @@ Each file is named `YYYY-MM-DD_<problem-slug>.py` and contains the problem state
 | 2026-12-10 | Replace Elements in an Array | Medium | https://leetcode.com/problems/replace-elements-in-an-array/ |
 | 2026-12-22 | Minimum Deletions for At Most K Distinct Characters | Easy | https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/ |
 | 2026-12-24 | Bulb Switcher | Medium | https://leetcode.com/problems/bulb-switcher/ |
+| 2026-12-25 | Bulb Switcher II | Medium | https://leetcode.com/problems/bulb-switcher-ii/ |
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
