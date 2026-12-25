@@ -89,6 +89,7 @@ Each file is named `YYYY-MM-DD_<problem-slug>.py` and contains the problem state
 | [1357-apply-discount-every-n-orders](https://github.com/SATYA-916/POTD/tree/master/1357-apply-discount-every-n-orders) |
 | [2295-replace-elements-in-an-array](https://github.com/SATYA-916/POTD/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/SATYA-916/POTD/tree/master/2301-match-substring-after-replacement) |
+| [2351-first-letter-to-appear-twice](https://github.com/SATYA-916/POTD/tree/master/2351-first-letter-to-appear-twice) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SATYA-916/POTD/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Two Pointers
 |  |
@@ -149,6 +150,7 @@ Each file is named `YYYY-MM-DD_<problem-slug>.py` and contains the problem state
 | [1202-smallest-string-with-swaps](https://github.com/SATYA-916/POTD/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/SATYA-916/POTD/tree/master/1844-replace-all-digits-with-characters) |
 | [2301-match-substring-after-replacement](https://github.com/SATYA-916/POTD/tree/master/2301-match-substring-after-replacement) |
+| [2351-first-letter-to-appear-twice](https://github.com/SATYA-916/POTD/tree/master/2351-first-letter-to-appear-twice) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SATYA-916/POTD/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/SATYA-916/POTD/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Depth-First Search
@@ -185,6 +187,7 @@ Each file is named `YYYY-MM-DD_<problem-slug>.py` and contains the problem state
 ## Counting
 |  |
 | ------- |
+| [2351-first-letter-to-appear-twice](https://github.com/SATYA-916/POTD/tree/master/2351-first-letter-to-appear-twice) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SATYA-916/POTD/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Brainteaser
 |  |
@@ -194,6 +197,10 @@ Each file is named `YYYY-MM-DD_<problem-slug>.py` and contains the problem state
 |  |
 | ------- |
 | [0498-diagonal-traverse](https://github.com/SATYA-916/POTD/tree/master/0498-diagonal-traverse) |
+## Bit Manipulation
+|  |
+| ------- |
+| [2351-first-letter-to-appear-twice](https://github.com/SATYA-916/POTD/tree/master/2351-first-letter-to-appear-twice) |
 <!---LeetCode Topics End-->lutions
 
 One tested Python solution per day for the [LeetCode Daily Coding Challenge](https://leetcode.com/problemset/), committed automatically every morning (IST).
