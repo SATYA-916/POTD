@@ -56,6 +56,7 @@ Each file is named `YYYY-MM-DD_<problem-slug>.py` and contains the problem state
 | [1202-smallest-string-with-swaps](https://github.com/SATYA-916/POTD/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/SATYA-916/POTD/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/SATYA-916/POTD/tree/master/1357-apply-discount-every-n-orders) |
+| [1424-diagonal-traverse-ii](https://github.com/SATYA-916/POTD/tree/master/1424-diagonal-traverse-ii) |
 | [2104-sum-of-subarray-ranges](https://github.com/SATYA-916/POTD/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/SATYA-916/POTD/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/SATYA-916/POTD/tree/master/2295-replace-elements-in-an-array) |
@@ -74,6 +75,7 @@ Each file is named `YYYY-MM-DD_<problem-slug>.py` and contains the problem state
 | ------- |
 | [0350-intersection-of-two-arrays-ii](https://github.com/SATYA-916/POTD/tree/master/0350-intersection-of-two-arrays-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/SATYA-916/POTD/tree/master/1202-smallest-string-with-swaps) |
+| [1424-diagonal-traverse-ii](https://github.com/SATYA-916/POTD/tree/master/1424-diagonal-traverse-ii) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/SATYA-916/POTD/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/SATYA-916/POTD/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SATYA-916/POTD/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -138,6 +140,7 @@ Each file is named `YYYY-MM-DD_<problem-slug>.py` and contains the problem state
 |  |
 | ------- |
 | [0264-ugly-number-ii](https://github.com/SATYA-916/POTD/tree/master/0264-ugly-number-ii) |
+| [1424-diagonal-traverse-ii](https://github.com/SATYA-916/POTD/tree/master/1424-diagonal-traverse-ii) |
 ## String
 |  |
 | ------- |
