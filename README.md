@@ -109,6 +109,7 @@ Each file is named `YYYY-MM-DD_<problem-slug>.py` and contains the problem state
 | [0264-ugly-number-ii](https://github.com/SATYA-916/POTD/tree/master/0264-ugly-number-ii) |
 | [0319-bulb-switcher](https://github.com/SATYA-916/POTD/tree/master/0319-bulb-switcher) |
 | [1352-product-of-the-last-k-numbers](https://github.com/SATYA-916/POTD/tree/master/1352-product-of-the-last-k-numbers) |
+| [2651-calculate-delayed-arrival-time](https://github.com/SATYA-916/POTD/tree/master/2651-calculate-delayed-arrival-time) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/SATYA-916/POTD/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Design
 |  |
