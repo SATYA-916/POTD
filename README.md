@@ -263,6 +263,7 @@ Each file is named `YYYY-MM-DD_<problem-slug>.py` and contains the problem state
 | 2026-12-24 | Bulb Switcher | Medium | https://leetcode.com/problems/bulb-switcher/ |
 | 2026-12-25 | Bulb Switcher II | Medium | https://leetcode.com/problems/bulb-switcher-ii/ |
 | 2026-12-27 | Traffic Signal Color | Easy | https://leetcode.com/problems/traffic-signal-color/ |
+| 2026-12-28 | Minimum Lights to Illuminate a Road | Medium | https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/ |
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
