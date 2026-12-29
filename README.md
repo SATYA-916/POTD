@@ -264,6 +264,7 @@ Each file is named `YYYY-MM-DD_<problem-slug>.py` and contains the problem state
 | 2026-12-25 | Bulb Switcher II | Medium | https://leetcode.com/problems/bulb-switcher-ii/ |
 | 2026-12-27 | Traffic Signal Color | Easy | https://leetcode.com/problems/traffic-signal-color/ |
 | 2026-12-28 | Minimum Lights to Illuminate a Road | Medium | https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/ |
+| 2026-12-29 | Maximum Profit from Valid Topological Order in DAG | Hard | https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/ |
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
