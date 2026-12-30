@@ -58,6 +58,7 @@ Each file is named `YYYY-MM-DD_<problem-slug>.py` and contains the problem state
 | [1352-product-of-the-last-k-numbers](https://github.com/SATYA-916/POTD/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/SATYA-916/POTD/tree/master/1357-apply-discount-every-n-orders) |
 | [1424-diagonal-traverse-ii](https://github.com/SATYA-916/POTD/tree/master/1424-diagonal-traverse-ii) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/SATYA-916/POTD/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/SATYA-916/POTD/tree/master/2104-sum-of-subarray-ranges) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/SATYA-916/POTD/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2256-minimum-average-difference](https://github.com/SATYA-916/POTD/tree/master/2256-minimum-average-difference) |
@@ -91,6 +92,7 @@ Each file is named `YYYY-MM-DD_<problem-slug>.py` and contains the problem state
 | [0350-intersection-of-two-arrays-ii](https://github.com/SATYA-916/POTD/tree/master/0350-intersection-of-two-arrays-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/SATYA-916/POTD/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/SATYA-916/POTD/tree/master/1357-apply-discount-every-n-orders) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/SATYA-916/POTD/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/SATYA-916/POTD/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2295-replace-elements-in-an-array](https://github.com/SATYA-916/POTD/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/SATYA-916/POTD/tree/master/2301-match-substring-after-replacement) |
@@ -155,6 +157,7 @@ Each file is named `YYYY-MM-DD_<problem-slug>.py` and contains the problem state
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/SATYA-916/POTD/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/SATYA-916/POTD/tree/master/1844-replace-all-digits-with-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/SATYA-916/POTD/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/SATYA-916/POTD/tree/master/2301-match-substring-after-replacement) |
 | [2351-first-letter-to-appear-twice](https://github.com/SATYA-916/POTD/tree/master/2351-first-letter-to-appear-twice) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SATYA-916/POTD/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -195,6 +198,7 @@ Each file is named `YYYY-MM-DD_<problem-slug>.py` and contains the problem state
 ## Counting
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/SATYA-916/POTD/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/SATYA-916/POTD/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2351-first-letter-to-appear-twice](https://github.com/SATYA-916/POTD/tree/master/2351-first-letter-to-appear-twice) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SATYA-916/POTD/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
