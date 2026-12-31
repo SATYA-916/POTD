@@ -270,6 +270,7 @@ Each file is named `YYYY-MM-DD_<problem-slug>.py` and contains the problem state
 | 2026-12-28 | Minimum Lights to Illuminate a Road | Medium | https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/ |
 | 2026-12-29 | Maximum Profit from Valid Topological Order in DAG | Hard | https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/ |
 | 2026-12-30 | Kth Distinct String in an Array | Easy | https://leetcode.com/problems/kth-distinct-string-in-an-array/ |
+| 2026-12-31 | Find Center of Star Graph | Easy | https://leetcode.com/problems/find-center-of-star-graph/ |
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
