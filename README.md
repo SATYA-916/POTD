@@ -338,3 +338,4 @@ Each file is named `YYYY-MM-DD_<problem-slug>.py` and contains the problem state
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/SATYA-916/POTD/tree/master/3411-maximum-subarray-with-equal-products) |
 | 2027-01-01 | First Bad Version | Easy | https://leetcode.com/problems/first-bad-version/ |
+| 2027-01-02 | Second Largest Digit in a String | Easy | https://leetcode.com/problems/second-largest-digit-in-a-string/ |
